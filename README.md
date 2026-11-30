@@ -152,3 +152,14 @@ def sentiment_analysis(text, access_token):
 文章中介绍的是针对单个文本进行情感分析。仓库中上传了批量文本分析（从Excel文件中读取批量文本，如评论，利用循环逻辑依次判断情感倾向，并输出批量分析结果），欢迎小伙伴们学习、交流！
 
 如有帮助，点个Star⭐️，就是对我莫大的鼓励支持！
+
+---
+
+## 赞赏支持
+
+如果这个项目对你有帮助，欢迎 Star 支持，或请作者喝杯咖啡。
+
+| 微信 (WeChat) | 支付宝 (Alipay) |
+|:---:|:---:|
+| <img src="screenshot/skm_wechat.png" alt="微信收款码" width="200"> | <img src="screenshot/skm_alipay.png" alt="支付宝收款码" width="200"> |
+
